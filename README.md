@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Ravikant Kumar
 
-<!--
-**imravi12/imravi12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack **MERN & TypeScript Developer** based in **New Delhi, India**, focused on building production SaaS dashboards, multi-tenant web apps, and scalable REST APIs.
 
-Here are some ideas to get you started:
+- **Portfolio:** [ravikantkumar-portfolio.vercel.app](https://ravikantkumar-portfolio.vercel.app)
+- **LinkedIn:** [linkedin.com/in/Ravi1201](https://linkedin.com/in/Ravi1201)
+- **Email:** imravi1201@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Projects
+
+| Project | Stack | Live Demo |
+|---|---|---|
+| [**WorkSphere**](https://github.com/imravi12/worksphere) | TypeScript, React 19, Node/Express 5, MongoDB, Zod, TanStack Query | [worksphere-rosy.vercel.app](https://worksphere-rosy.vercel.app) |
+| [**VideoPlay**](https://github.com/imravi12/VideoPlay) | React 19, Redux Toolkit, Node/Express 5, MongoDB, Cloudinary, JWT | [videoplay-frontend.vercel.app](https://videoplay-frontend.vercel.app) |
+| [**InsightFlow**](https://github.com/imravi12/insightflow) | React 19, TypeScript, Recharts, Zustand, Tailwind CSS | [insightflows.vercel.app](https://insightflows.vercel.app/dashboard) |
+
+#### Core Tech Stack
+`TypeScript` · `JavaScript` · `React` · `Redux Toolkit` · `TanStack Query` · `Tailwind CSS` · `Node.js` · `Express.js` · `MongoDB` · `Mongoose` · `JWT` · `Zod` · `GitHub Actions`
